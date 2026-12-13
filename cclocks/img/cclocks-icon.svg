@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>CClocks app icon</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2C2C2E"/>
+      <stop offset="1" stop-color="#0A0A0A"/>
+    </linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#9A9A9A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="229" fill="url(#bg)"/>
+  <path d="M 813.47 647.91 A 321.60 321.60 0 1 1 788.62 332.16 A 42.88 42.88 0 0 1 717.52 380.12 A 235.84 235.84 0 1 0 735.74 611.67 A 42.88 42.88 0 0 1 813.47 647.91 Z" fill="none" stroke="url(#c)" stroke-width="44" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="799.9" cy="490.1" r="45" fill="#FF9F0A"/>
+</svg>

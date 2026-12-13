@@ -15,9 +15,35 @@
   <meta property="og:url" content="https://carastosoft.com/">
   <meta property="og:title" content="CarastoSoft — Software & Digital Product Studio">
   <meta property="og:description" content="Crafting refined digital experiences with purpose and precision. Creators of CClocks.">
+  <link rel="canonical" href="https://carastosoft.com/">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CarastoSoft",
+    "url": "https://carastosoft.com/",
+    "email": "hello@carastosoft.com",
+    "sameAs": ["https://www.instagram.com/carastosoft/"],
+    "makesOffer": {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "MobileApplication",
+        "name": "CClocks: Home Screen & StandBy",
+        "operatingSystem": "iOS",
+        "applicationCategory": "UtilitiesApplication",
+        "url": "https://carastosoft.com/cclocks/",
+        "downloadUrl": "https://apps.apple.com/app/cclocks/id6800232637"
+      }
+    }
+  }
+  </script>
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'><path fill='%2308090b' d='M0 0h16v16H0z'/><path fill='%23ffffff' d='M4 3h8v2H4zm-2 2h2v6H2zm2 6h8v2H4z'/></svg>">
+  <link rel="icon" type="image/svg+xml" href="/cclocks/img/cclocks-icon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="/cclocks/img/cclocks-icon-48.png">
+  <link rel="apple-touch-icon" href="/cclocks/img/cclocks-icon-180.png">
 
   <style>
     /* Schrift „Inter“ lokal eingebunden (SIL Open Font License) – keine Verbindung zu Google */
@@ -134,7 +160,7 @@
       display: flex;
       flex-direction: column;
       gap: 100px;
-      padding: 100px 0 120px 0;
+      padding: 64px 0 120px 0;
     }
 
     /* Hero Section */
@@ -300,6 +326,21 @@
       color: var(--cclocks-accent);
     }
 
+    .project-icon-app {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      flex-shrink: 0;
+      display: block;
+      box-shadow: 0 0 0 1px var(--border-color);
+      transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+
+    .project-card:hover .project-icon-app {
+      box-shadow: 0 0 0 1px var(--border-hover);
+      transform: scale(1.05);
+    }
+
     .project-card:hover .project-icon,
     .project-card:hover .project-icon-vector {
       border-color: var(--border-hover);
@@ -338,6 +379,54 @@
 
     .project-card:hover .project-action svg {
       transform: translateX(5px);
+    }
+
+    /* Featured app */
+    .featured {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+      background: var(--surface-card);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+    }
+    .featured::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(circle at 15% 0%, rgba(255,122,0,.10), transparent 55%);
+      pointer-events: none;
+    }
+    .featured-body { padding: 48px 48px 36px; display: flex; flex-direction: column; gap: 18px; position: relative; }
+    @media (max-width: 600px) { .featured-body { padding: 32px 24px 28px; } }
+    .featured-top { display: flex; align-items: center; gap: 18px; }
+    .featured-icon { width: 72px; height: 72px; border-radius: 17px; flex-shrink: 0; box-shadow: 0 12px 28px rgba(0,0,0,.55), 0 0 0 1px var(--border-color); }
+    .featured-kicker { font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--cclocks-accent); font-weight: 500; }
+    .featured h1 { font-size: 2.6rem; font-weight: 600; line-height: 1.1; letter-spacing: -0.03em; color: #fff; }
+    .featured p.lead { font-size: 1.1rem; color: var(--text-secondary); font-weight: 300; line-height: 1.65; max-width: 640px; }
+    .featured-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 6px; }
+    .appstore-btn { display: inline-flex; align-items: center; gap: 12px; background: #000; color: #fff; padding: 10px 22px; border-radius: 12px; border: 1px solid rgba(255,255,255,.22); text-decoration: none; transition: all .25s ease; }
+    .appstore-btn:hover { border-color: var(--cclocks-accent); box-shadow: 0 0 20px rgba(255,122,0,.15); }
+    .appstore-btn svg { width: 22px; height: 22px; fill: currentColor; }
+    .appstore-btn .tx { display: flex; flex-direction: column; line-height: 1.15; }
+    .appstore-btn .tx small { font-size: .62rem; text-transform: uppercase; letter-spacing: .05em; color: #a1a1a6; }
+    .appstore-btn .tx b { font-size: 1.02rem; font-weight: 600; }
+    .more-link { color: var(--text-primary); text-decoration: none; font-size: .92rem; display: inline-flex; align-items: center; gap: 8px; }
+    .more-link svg { width: 15px; height: 15px; transition: transform .25s ease; }
+    .more-link:hover svg { transform: translateX(4px); }
+    .featured-meta { font-size: .8rem; color: var(--text-tertiary); }
+    .featured-shot { display: block; position: relative; border-top: 1px solid var(--border-color); background: #111214; }
+    .featured-shot img { width: 100%; height: auto; display: block; }
+
+    @media (max-width: 600px) {
+      header { padding: 22px 0; }
+      .brand { font-size: 0.78rem; letter-spacing: 0.14em; gap: 10px; }
+      nav { gap: 16px; }
+      nav a { font-size: 0.8rem; }
+      .featured-icon { width: 56px; height: 56px; border-radius: 13px; }
+      .featured h1 { font-size: 2.1rem; }
+      .featured p.lead { font-size: 1rem; }
     }
 
     /* Studio Section */
@@ -500,7 +589,7 @@
       CarastoSoft
     </a>
     <nav>
-      <a href="#products">Products</a>
+      <a href="/cclocks/">CClocks</a>
       <a href="#about">About</a>
       <a href="#support">Support</a>
     </nav>
@@ -508,64 +597,30 @@
 
   <main class="container">
 
-    <section class="hero">
-      <div class="hero-label">Independent Software Studio</div>
-      <h1>Crafting refined digital experiences with purpose and precision.</h1>
-      <p>
-        CarastoSoft is a dedicated development studio focused on building high-performance mobile applications and tailored software solutions.
-      </p>
-    </section>
-
-    <section id="products">
-      <div class="section-header">
-        <h2 class="section-title">Selected Works</h2>
-      </div>
-      
-      <div class="projects-grid">
-        
-        <!-- Dice Dice Dice ausgeblendet – zum Reaktivieren den Kommentar entfernen
-        <a href="/dicedicedice/" class="project-card">
+    <section id="products" class="featured" aria-labelledby="cclocks-title">
+      <div class="featured-body">
+        <div class="featured-top">
+          <img src="/cclocks/img/cclocks-icon.svg" alt="CClocks app icon" class="featured-icon" width="72" height="72">
           <div>
-            <div class="project-meta">
-              <span class="project-category">iOS Mobile Game</span>
-              <span class="project-status">Available</span>
-            </div>
-            <div class="project-title-wrapper">
-              <img src="dice_icon.png" alt="Dice Dice Dice Icon" class="project-icon" width="44" height="44">
-              <h3 class="project-title">Dice Dice Dice</h3>
-            </div>
-            <p class="project-description">
-              A minimalist 16-bit retro clicker game centered around engaging progression loops, strategy, and multiplier mechanics.
-            </p>
+            <div class="featured-kicker">New in 1.3 · Our iOS App</div>
+            <h1 id="cclocks-title">CClocks</h1>
           </div>
-          <div class="project-action">
-            <span>Explore Project</span>
+        </div>
+        <p class="lead">Analog and digital clock widgets for your iPhone Home Screen, Lock Screen and StandBy – chronographs, calendars, weather and astro, plus a Wallpaper Studio that matches it all.</p>
+        <div class="featured-actions">
+          <a href="https://apps.apple.com/app/cclocks/id6800232637" class="appstore-btn" target="_blank" rel="noopener" aria-label="Download CClocks on the App Store">
+            <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 52.3-12 69.5-34.3z"/></svg>
+            <span class="tx"><small>Download on the</small><b>App Store</b></span>
+          </a>
+          <a href="/cclocks/" class="more-link">Explore CClocks – analog clock widgets for iPhone
             <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path></svg>
-          </div>
-        </a>
-        -->
-
-        <a href="/cclocks/" class="project-card">
-          <div>
-            <div class="project-meta">
-              <span class="project-category">iOS Customization</span>
-              <span class="project-status pro">New Release</span>
-            </div>
-            <div class="project-title-wrapper">
-              <div class="project-icon-vector" aria-hidden="true"><span>C</span>C</div>
-              <h3 class="project-title">CClocks</h3>
-            </div>
-            <p class="project-description">
-              Personalize your Home Screen, Lock Screen, and StandBy mode with premium, handcrafted clock and calendar widgets.
-            </p>
-          </div>
-          <div class="project-action">
-            <span>Explore CClocks</span>
-            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path></svg>
-          </div>
-        </a>
-
+          </a>
+        </div>
+        <p class="featured-meta">Free download · No ads, no tracking · English, Deutsch, Italiano, Español, Français, Português, 日本語</p>
       </div>
+      <a href="/cclocks/" class="featured-shot" aria-label="Explore CClocks">
+        <img src="/cclocks/img/cclocks-13-header.webp" alt="Five iPhones showing CClocks widgets: a wide analog clock, month calendar, analog chronograph, weather and a digital clock on custom wallpapers" width="2400" height="1029" fetchpriority="high">
+      </a>
     </section>
 
     <section id="about">
@@ -578,7 +633,7 @@
         </div>
         <div class="studio-content">
           <p>
-            CarastoSoft operates as an independent studio based in Germany, prioritizing craftsmanship, clean architecture, and intuitive user interface design.
+            CarastoSoft is an independent software studio based in Germany, building high-performance iOS apps with purpose and precision – prioritizing craftsmanship, clean architecture and intuitive design.
           </p>
           <p>
             Every product is designed and engineered to deliver exceptional performance, reliability, and modern aesthetic standards.
