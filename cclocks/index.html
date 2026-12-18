@@ -989,6 +989,26 @@
     .new-card-body p { font-size: 0.92rem; color: var(--text-secondary); font-weight: 300; line-height: 1.6; }
     .new-also { margin-top: 20px; font-size: 0.9rem; color: var(--text-secondary); font-weight: 300; text-align: center; }
 
+
+    /* Guides */
+    .guides-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .guide-card { display: flex; flex-direction: column; background: var(--surface-card); border: 1px solid var(--border-color); border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
+    .guide-card:hover { border-color: var(--border-hover); transform: translateY(-2px); }
+    .guide-card img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+    .guide-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .guide-kicker { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+    .guide-body h3 { font-size: 1.05rem; font-weight: 600; color: #fff; line-height: 1.35; }
+    .guide-body p { font-size: .88rem; color: var(--text-secondary); font-weight: 300; line-height: 1.55; }
+    .guide-more { margin-top: auto; padding-top: 8px; font-size: .85rem; color: var(--text-primary); font-weight: 500; }
+    @media (max-width: 768px) {
+      .guides-grid { grid-template-columns: 1fr; gap: 12px; }
+      .guide-card { flex-direction: row; align-items: stretch; }
+      .guide-card img { width: 112px; aspect-ratio: auto; height: auto; object-fit: cover; flex-shrink: 0; }
+      .guide-body { padding: 14px 16px; gap: 3px; }
+      .guide-kicker, .guide-body p { display: none; }
+      .guide-body h3 { font-size: .98rem; }
+      .guide-more { padding-top: 4px; font-size: .8rem; color: var(--text-secondary); }
+    }
     .showcase-grid.eight { }
     @media (min-width: 769px) { .showcase-grid.eight { grid-template-columns: repeat(4, 1fr); } }
 
@@ -1028,6 +1048,7 @@
       <a href="#showcase">Showcase</a>
       <a href="#features">Features</a>
       <a href="#setup">Setup</a>
+      <a href="#guides">Guides</a>
       <a href="#pro">Free vs Pro</a>
       <a href="#faq">FAQ</a>
       <a href="#support">Support</a>
@@ -1284,13 +1305,42 @@
           Tip: The app shows a short animation of these steps in every widget category. For weather and astro widgets, allow location access so they always show your current place.
         </p>
       </div>
-      <div class="guides-links" style="margin-top:28px;text-align:center;font-size:.95rem;color:var(--text-secondary)">
-        Guides:
-        <a href="analog-clock-widget-iphone/" style="color:var(--text-primary)">Analog clock on the Home Screen</a> ·
-        <a href="standby-clock-iphone/" style="color:var(--text-primary)">Analog clock in StandBy</a> ·
-        <a href="matching-wallpaper-widgets/" style="color:var(--text-primary)">Wallpaper that matches your widgets</a>
-      </div>
 
+    </section>
+
+    <section id="guides">
+      <div class="section-header">
+        <h2 class="section-title">Guides</h2>
+      </div>
+      <div class="guides-grid">
+        <a class="guide-card" href="analog-clock-widget-iphone/">
+          <img src="img/guide-analog.webp" alt="A wide CClocks analog clock widget on an iPhone Home Screen" width="640" height="400" loading="lazy">
+          <div class="guide-body">
+            <span class="guide-kicker">Guide</span>
+            <h3>Analog clock on your Home Screen</h3>
+            <p>Add CClocks Analog and pick one of 16 watch faces – in under a minute.</p>
+            <span class="guide-more">Read the guide &rarr;</span>
+          </div>
+        </a>
+        <a class="guide-card" href="standby-clock-iphone/">
+          <img src="img/guide-standby.webp" alt="A CClocks analog clock and moon phase widget in iPhone StandBy" width="640" height="400" loading="lazy">
+          <div class="guide-body">
+            <span class="guide-kicker">Guide</span>
+            <h3>An analog clock in StandBy</h3>
+            <p>Turn your charging iPhone into a desk or nightstand clock.</p>
+            <span class="guide-more">Read the guide &rarr;</span>
+          </div>
+        </a>
+        <a class="guide-card" href="matching-wallpaper-widgets/">
+          <img src="img/guide-wallpaper.webp" alt="The CClocks Wallpaper Studio with style and color controls" width="640" height="400" loading="lazy">
+          <div class="guide-body">
+            <span class="guide-kicker">Guide</span>
+            <h3>A wallpaper that matches your widgets</h3>
+            <p>Create one in the Wallpaper Studio, in your colors and exact resolution.</p>
+            <span class="guide-more">Read the guide &rarr;</span>
+          </div>
+        </a>
+      </div>
     </section>
 
     <section id="pro">
@@ -1507,7 +1557,7 @@
     <div class="footer-links">
       <a href="../privacy-policy.html">Privacy Policy</a>
       <a href="#support">Support</a>
-      <a href="analog-clock-widget-iphone/">Guides</a>
+      <a href="#guides">Guides</a>
       <a href="../terms-of-service.html">Terms of Use</a>
       <a href="../legal-notice.html">Legal Notice</a>
     </div>
