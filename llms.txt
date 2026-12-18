@@ -1,0 +1,26 @@
+# CarastoSoft
+
+> CarastoSoft is an independent software studio. Its app CClocks brings handcrafted analog and digital clock, calendar, weather and astro widgets to the iPhone and iPad Home Screen, Lock Screen and StandBy, plus a Wallpaper Studio. No ads, no tracking.
+
+## CClocks: Home Screen & StandBy
+
+- Platform: iPhone and iPad (App Store), iOS widgets
+- What it does: 16 handcrafted analog watch faces (classic, chronograph, tachymeter, pilot, dive; round or square, optional ticking seconds hand), digital clocks, 30 calendar styles, weather and astro widgets (moon phase, sunrise and sunset), Lock Screen widgets, StandBy support
+- Wide analog clocks: "CClocks Analog Wide" shows a classic dial across the full width of a medium widget, with a ticking seconds hand
+- Wallpaper Studio: creates wallpapers on the device in 8 styles (Aurora, Haze, Prism, Arcs, Waves, Marble, Silk, Drape), in the user's colors and the exact screen resolution; nothing is uploaded
+- Pricing: free download with free designs (including the Horizon wide clock and the Aurora wallpaper style). CClocks Pro is an optional monthly or yearly subscription that unlocks every design, all 25 accent colors and all wallpaper styles; the yearly plan starts with a one-week free trial. Prices are shown in local currency in the App Store.
+- Privacy: no ads, no tracking, no account needed
+- Languages: English, German, Italian, Spanish, French, Portuguese (Brazil), Japanese
+
+## Links
+
+- [CClocks overview, screenshots and FAQ](https://carastosoft.com/cclocks/)
+- [App Store](https://apps.apple.com/app/cclocks/id6800232637)
+- [How to add an analog clock widget to your iPhone Home Screen](https://carastosoft.com/cclocks/analog-clock-widget-iphone/)
+- [How to use an analog clock in iPhone StandBy](https://carastosoft.com/cclocks/standby-clock-iphone/)
+- [How to make a wallpaper that matches your iPhone widgets](https://carastosoft.com/cclocks/matching-wallpaper-widgets/)
+
+## Contact
+
+- Developer: CarastoSoft (Stefano Cumini)
+- Email: hello@carastosoft.com
